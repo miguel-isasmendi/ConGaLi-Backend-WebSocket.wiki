@@ -1,4 +1,4 @@
-Welcome to **ConGaLi** - the websocket oriented simulation of Conway's Game of Life backend support powered by [Hadoop][hadoop], [Hive][hive] and [Redshift][redshift].
+Welcome to **ConGaLi** - the websocket oriented simulation of Conway's Game of Life backend support powered by <<TODO>>.
 
 This wiki is the main source of documentation for **developers** working with (or contributing to) the ConGaLi project. If this is your first time hearing about ConGaLi, we recommend starting with the [ConGaLi website][website].
 
@@ -14,7 +14,4 @@ This wiki is the main source of documentation for **developers** working with (o
 
 Check out our [[Talk to us]] page for different ways of getting in touch.
 
-[website]: http://congalianalytics.com
-[hadoop]: http://hadoop.apache.org/
-[hive]: http://hive.apache.org/
-[redshift]: http://aws.amazon.com/redshift/
+[website]: http://congali.com
