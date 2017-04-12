@@ -1,6 +1,4 @@
-The ConGaLi team works with the open source community to deliver ConGaLi, the best's most powerful analytics platform.
-
-Let's build the future of analytics together.
+The ConGaLi team works with the open source community to deliver ConGaLi, the best's collaborative Conway's Game simulation online.
 
 ## Contributing
 
