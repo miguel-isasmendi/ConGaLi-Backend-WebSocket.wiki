@@ -1,12 +1,17 @@
-Conway's Game of Life simulation powered by <>.
+Conway's Game of Life simulation powered by Socket.io and Node.js.
 
-ConGaLi is a complete, loosely coupled web analytics platform that lets you capture, store and analyse granular customer-level and event-level data:
+ConGaLi is a game that will let you simulate Conway's Game cells survival and generation by different players at real time among the following features:
 
-* 
+* Multi player
+* Real time
+* Cells distributions templates
+* User settings
 
 ConGaLi has been technically designed to:
 
-* 
+* Handle client requests agnostically.
+* Allow various cell grids per game.
+* Allow joining and leaving other user's game.
 
 ### More information
 
