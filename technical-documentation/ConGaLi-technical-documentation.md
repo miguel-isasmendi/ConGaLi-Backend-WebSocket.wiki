@@ -1,6 +1,6 @@
 [**HOME**](Home) » **CONGALI TECHNICAL DOCUMENTATION**
 
-The technical documentation reflects the ConGaLi architecture, with sub-systems:
+The technical documentation reflects the ConGaLi architecture, with his sub-systems:
 
 ![architecture][technical-architecture]
 
