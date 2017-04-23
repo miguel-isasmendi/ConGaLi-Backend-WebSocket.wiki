@@ -2,7 +2,7 @@ This are the instructions needed to run ConGaLi on your local environment.
 
 This configuration uses a local installation of istambul for coverage, so you won't need to run any particular script before the build process. There are possible failures running Istanbul on Windows so, if any issue arises, yo will have to investigate on that direction.
 
-This server is configured and is suggested to be tested along with the Web fronted developed along.
+This server is configured and is suggested to be tested along with the Web fronted developed along, although you can use whenever client you like, as long you provide the propper data to this endpoint.
 
 ## Build Setup
 

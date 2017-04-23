@@ -8,7 +8,7 @@ Having into account that this is a architectural setup that will change in the f
 
 ## 1. Handlers
 
-The handlers layer is responsible of handle all the web socket requests from the client and evaluate if the data received have the structure and the data expected from him. so these are it responsibilities:
+The handlers layer is responsible of handle all the web socket requests from the client and evaluate if the data received have the structure and the data expected from him. so these are it's responsibilities:
 
 * Configure sockets to be able to interact with the server every time it's required to expand or decrease the permissions for that socket
 * Checking user session and permissions to access the operation that has been received.
@@ -26,6 +26,8 @@ The main and relevant handlers are:
 
 This part is intended to be partly displaced to a separated REST backend implementation that will be the responsible of the domain logic provided as managers of the behavior of each one of the actions required. This will allow an very particular and interesting horizontal growth.
 
+Some of this objects have the responsibility to throw exceptions upon expected miss behaviors that are assumed to be handled in the Handlers layer to be finally sent, if the case merits, to the client.
+
 ### 2.1. Business Logic Managers
 
 There are two kinds of logic managers that would resemble each one to a different kind of rest service:
@@ -39,15 +41,15 @@ They differ in the fact that the Specific Logic Managers intention is to work on
 
 Business Logic Managers have the responsibility to take into account the following criteria:
 
-*
+* Propagate or generate their own AppException instances.
+* Validate general expected argument criteria
+* provides a semantically clear interface to support the operations required for
 
 ### 2.2. Model
 
 The domain objects are the representation of the core objects whose interaction leads the ulterior motif of the system. The granularity of the domain, and the degree of the cohesion they have needs to be addressed and responsibilities has to be delegated even through different microservices. This decision has to take into account that the whole purpose of this system is to be as close as a real-time application could be given the average infrastructure it has.
 
 Such analysis is undergoing at the moment of writing.
-
-Some of this objects have the responsibility to throw exceptions upon expected miss behaviors that are assumed to be handled in the proper layer to be finally sent, if the case merits, to the client.
 
 Given that constraints, the actual models are:
 

@@ -21,6 +21,7 @@ advantages are:
 * **Scalable** - .
 * **Integrable with other data sources** - .
 * **Clean separation of gaming interaction and data storage an analysis** - .
+* **Easy to modify and extend** - .
 
 ## Technical limitations
 
