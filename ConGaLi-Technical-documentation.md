@@ -1,5 +1,7 @@
 [**HOME**](Home) » **CONGALI TECHNICAL DOCUMENTATION**
 
+This documentation is intended for readers with technical background on IT, although it should be relatively approachable for a non technical eventual reader, but no promises made on keeping on that way :)
+
 The technical documentation reflects the ConGaLi architecture, with his layers:
 
 Having into account that this is a architectural setup that will change in the future, the actual implementation of this server is separated into the following layers that will be explained below:
@@ -32,10 +34,10 @@ Some of this objects have the responsibility to throw exceptions upon expected m
 
 There are two kinds of logic managers that would resemble each one to a different kind of rest service:
 * General Logic Managers
-** GeneralCommunicationHandler
+    * GeneralCommunicationHandler
 * Specific Logic Managers
-** ConwaysGameBusinessLogicManager
-** UserBusinessLogicManager
+    * ConwaysGameBusinessLogicManager
+    * UserBusinessLogicManager
 
 They differ in the fact that the Specific Logic Managers intention is to work on events that affects heavily on the domain objects stored and the game logic, which is not the case for the General Logic Managers.
 
