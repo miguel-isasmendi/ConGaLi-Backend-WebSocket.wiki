@@ -18,8 +18,8 @@ ConGaLi has been technically designed to:
 This wiki is the main source of documentation for **developers** working with (or contributing to) the ConGaLi project. Sections include:
 * [[About ConGaLi|ConGaLi-overview]] (this section) - introducing ConGaLi, why we built it and what it does
 * [[Project and Community|ConGaLi-project-and-community]] - the open-source project, our community and how to contribute
-* [[Setup Guide|Setting-up-snowplow]] - a step-by-step guide to setting up and running ConGaLi
-* [[Technical Documentation|ConGaLi-technical-documentation]] - technical documentation on ConGaLi and its five sub-systems
+* [[Setup Guide|Setting-up-ConGaLi]] - a step-by-step guide to setting up and running ConGaLi
+* [[Technical Documentation|ConGaLi-technical-documentation]] - technical documentation on ConGaLi
 
 ### Additional support / resources
 
