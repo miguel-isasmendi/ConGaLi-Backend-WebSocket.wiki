@@ -1,14 +1,7 @@
 ConGaLi has an architecture which consists of the following sub-systems:
 
 ![architecture] [conceptual-architecture]
-
-To briefly explain these sub-systems:
-
-* **Handlers** .
-* **BusinessLogicManagers** .
-* **Models** .
-* **Storage** .
-
+Actually the architecture is in the mist of changes to go from a monolithic backend server to a microservices architecture, change that it's explained in detail on the technical documentation.
 
 In the rest of this page we explain our rationale for this architecture, map out the specific technical components and finally flag up the strengths and limitations of this architecture.
 
@@ -17,7 +10,7 @@ In the rest of this page we explain our rationale for this architecture, map out
 ConGaLi's distinctive architecture has been informed by a set of key design principles:
 
 1. **Good scalability** - ConGaLi should be able to scale.
-2. **Separation of concerns** - event tracking and event analysis should be two separate systems, only loosely-coupled
+2. **Separation of concerns** - event handling and data storage retrieval and change should be at least two separate systems, only loosely-coupled
 
 ## Technical strengths
 
@@ -27,7 +20,7 @@ advantages are:
 
 * **Scalable** - .
 * **Integrable with other data sources** - .
-* **Clean separation of tracking and analysis** - .
+* **Clean separation of gaming interaction and data storage an analysis** - .
 
 ## Technical limitations
 
