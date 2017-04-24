@@ -63,17 +63,15 @@ Business Logic Managers have the responsibility to take into account the followi
 
 Specific Logic Managers are a concept tied to extinction as soon we could implement his provided services into a plain REST server, that will interact with the client, but will share the same authentication validation than the rest of the services.
 
-Business logic managers are a concept that will remain on time handling the different users game implementations and are intended to work and store the in-memory cached version of the game to allow the rapid response on the game, and decoupling the storage of it's games making this layer resilient even without any Storage layer server up, giving the architecture time to get these servers up and allowing the possibility of a smooth recovery.
+Business Logic Managers are a concept that will remain on time handling the different users game implementations and are intended to work and store the in-memory cached version of the game to allow the rapid response on the game, and decoupling the storage of it's games making this layer resilient even without any Storage layer server up, giving the architecture time to get these servers up and allowing the possibility of a smooth recovery.
 
 It's very important to point out that the decision to use Javascript, allowed me to think in a model to store the game grid having a very small footprint, but that's a decision that will be explained further on the Model section.
 
 ### 2.2. Model
 
-The domain objects are the representation of the core objects whose interaction leads the ulterior motif of the system. The granularity of the domain, and the degree of the cohesion they have needs to be addressed and responsibilities has to be delegated even through different microservices. This decision has to take into account that the whole purpose of this system is to be as close as a real-time application could be given the average infrastructure it has.
+The domain objects are the representation of the core objects whose interaction leads the ulterior motif of the system. The granularity of the domain and the degree of the cohesion they have, needs to be addressed and responsibilities has to be delegated even through different microservices. This decision has to take into account that the whole purpose of this system is to be as close as a real-time application could be given the average infrastructure it has. Such analysis is still undergoing at the moment of writing, but the main direction of the design is already taken.
 
-Such analysis is undergoing at the moment of writing.
-
-Given that constraints, the actual models are:
+The design principles that lead the design was also heavily affected by memory constraints, among others, that are such that lead to a particular implementation of each one of the Models. Given that constraints, the actual models are:
 
 * CellsGrid
 * CellsTemplateDefinition
@@ -82,9 +80,22 @@ Given that constraints, the actual models are:
 * TemplateGroup
 * User
 
+#### 2.2.1. Cells Grid
+The design of this Model had to take into account that it have to be as light weight as possible taking the most of the possible scarce resources available. Having said that, the design taken had the following principles in mind:
+
+* The grid required information such as the boundaries of a grid and name identification, among others.
+* Giving the memory contraints, the amount of cells stored has to be minimal, giving the responsibility to calculate iterate over the living cells to the grid, among others. Also, it lead to deprive each Cell representation to know it's neighbors, leaving that to the Cells grid to figure out.
+* It will have the responsibility of generate upon request a new generation of cells abiding, of course, to the domain rules to do so.
+
+#### 2.2.2. CellsTemplateDefinition
+The design of this Model is intended to represent a grouping form of points that can be used with a given offset, and can represent a well know cells configuration on a cells grid.
+
+#### 2.2.3. ContextUnawareCell
+The design of this Model is intended to represent a given point in a cell, and a given color. It doesn't know he's neighbors at all, that's CellsGrid responsibility.
+
 ## 4. Storage
 
-The storage layer may be the less solid implementation in the system right now. This is given the time constraints for building this application. Nevertheless, the debate on how should the persistence of the data be handled is insipient. The choices will be clearly associated to the selected architecture and division of the responsibilities on different microservices.
+The storage layer may be the less solid implementation in the system right now. This is given the time constraints for building this application. Nevertheless, the debate on how should the persistence of the data be handled is incipient. The choices will be clearly associated to the selected architecture and division of the responsibilities on different microservices.
 
 At the moment of writing, the StorageDAO stores Models in data structures on memory. Implementation that's more flexible to the current development process, but needs to be improved on the  mid term, at most.
 
