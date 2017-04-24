@@ -2,15 +2,19 @@
 
 This documentation is intended for readers with technical background on IT, although it should be relatively approachable for a non technical eventual reader, but no promises made on keeping on that way :)
 
+The choice for using Node.js relies on his concurrency features that uses the event-loop an thread pools that are handled internally to allow me to ensure that I can run fast throughput service without blocking the stored representation that is held on memory in the domain business manager (DBM) layer. But this decision has to atone the decision for splitting the service, probably leaving the in-memory version of the service on the DBMs. This will be discussed further on the following sections.
+
 The technical documentation reflects the ConGaLi architecture, with his layers:
 
 Having into account that this is a architectural setup that will change in the future, the actual implementation of this server is separated into the following layers that will be explained below:
 
 ![architecture][technical-architecture]
 
+The load balancing on the WebSocket layer could be handled with [PM2] (http://pm2.keymetrics.io/) and the authentication with JWT/JMS across all servers.
+
 ## 1. Handlers
 
-The handlers layer is responsible of handle all the web socket requests from the client and evaluate if the data received have the structure and the data expected from him. so these are it's responsibilities:
+The handlers layer is responsible of handle all the web socket requests from the client and evaluate if the data received have the structure and the data expected from him. So, next are it's responsibilities:
 
 * Configure sockets to be able to interact with the server every time it's required to expand or decrease the permissions for that socket
 * Checking user session and permissions to access the operation that has been received.
@@ -20,19 +24,29 @@ The handlers layer is responsible of handle all the web socket requests from the
 
 The main and relevant handlers are:
 * ConnectionHandler
+    * Ensures to wire up the sockets connected and delegate the configurations to the rest of the handlers, so they can configure each one of those too.
 * ConwaysGameHandler
+    * Configure the sockets to allow game creation and references the proper DBM to delegate further client requests.
 * GeneralCommunicationHandler
+    * It's bound to disapear. It provides data retrieval interface to the client. It will be replaced with a REST server.
 * UserSessionConnectionHandler
+    * The handler that deals with the rustic auth layer that will be replaced with JWS/JWT on the not so distant future.
+
+The decision of build this layer lead the rest of the layers to be implemented using the Node.js array of tools. This is not necessarily to be like that forever, but it certainly forced the architecture of the monolithic stage of the app to be that way. The development of this backend server was carried along with the creation of the first client of this implementation, that is a web interface (see [ConGaLi-Web-Fronted](https://github.com/miguel-isasmendi/ConGaLi-Web-Fronted)), this allowed to maintain the whole implementation under the scope of the technologic features and implementation constraints and advantages of ECMAScript 5+.
+
+So, we delayed further decisions about microservices communication and interactions up to the point of having this implementation of the server already working, properly tested so we can rely on that when splitting the server to ensure a speedier recovery on any error or change we could suffer.
+
+The horizontal growth expected to happen on these has is foundations on the decision of allowing a server to handle one or more game instances without taking into account nor being affected by the fact that it could exist other service that will have other instance of a game for the same player. These, actually don't have to interact with each other, so these lack of coupling could be taken as an advantage creating a pool of servers (with a tool such as [PM2](http://pm2.keymetrics.io/), for instance), each one can have a single instance or several handler instances running making easier to control port saturation due the Websocket's resource consuming nature. As a consecuence, we will need a load balancer as an interface to the clients that will have this criteria, among others, into account to delegate the responsibility to hold a game during all it's life cicle to a particular instance of this server.
 
 ## 2. Domain
 
-This part is intended to be partly displaced to a separated REST backend implementation that will be the responsible of the domain logic provided as managers of the behavior of each one of the actions required. This will allow an very particular and interesting horizontal growth.
+This part is intended to be partly displaced to a separated REST backend implementation that will be the responsible of the domain logic provided as managers of the behavior of each one of the actions required. This will allow a very particular and interesting horizontal growth.
 
-Some of this objects have the responsibility to throw exceptions upon expected miss behaviors that are assumed to be handled in the Handlers layer to be finally sent, if the case merits, to the client.
+Some of this objects have the responsibility to throw exceptions upon expected miss behaviors that are assumed to be handled in the Handlers layer to be finally sent, if the case merits and require it, to the client.
 
 ### 2.1. Business Logic Managers
 
-There are two kinds of logic managers that would resemble each one to a different kind of rest service:
+There are two kinds of logic managers that would resemble each one to a different kind of service:
 * General Logic Managers
     * GeneralCommunicationHandler
 * Specific Logic Managers
@@ -45,7 +59,13 @@ Business Logic Managers have the responsibility to take into account the followi
 
 * Propagate or generate their own AppException instances.
 * Validate general expected argument criteria
-* provides a semantically clear interface to support the operations required for
+* Provide a semantically clear interface to support the operations required for the layers exposed to a system outside the boundaries of a handler or a simple REST server.
+
+Specific Logic Managers are a concept tied to extinction as soon we could implement his provided services into a plain REST server, that will interact with the client, but will share the same authentication validation than the rest of the services.
+
+Business logic managers are a concept that will remain on time handling the different users game implementations and are intended to work and store the in-memory cached version of the game to allow the rapid response on the game, and decoupling the storage of it's games making this layer resilient even without any Storage layer server up, giving the architecture time to get these servers up and allowing the possibility of a smooth recovery.
+
+It's very important to point out that the decision to use Javascript, allowed me to think in a model to store the game grid having a very small footprint, but that's a decision that will be explained further on the Model section.
 
 ### 2.2. Model
 
