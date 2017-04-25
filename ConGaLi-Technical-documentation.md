@@ -8,7 +8,7 @@ Having into account that this is a architectural setup that will change in the f
 
 ![architecture][technical-architecture]
 
-The load balancing on the WebSocket layer could be handled with [PM2] (http://pm2.keymetrics.io/) and the authentication with JWT/JMS across all servers.
+The load balancing on the WebSocket layer could be handled with [PM2](http://pm2.keymetrics.io/) and the authentication with JWT/JMS across all servers.
 
 ## 1. Handlers
 
@@ -28,13 +28,13 @@ The main and relevant handlers are:
 * GeneralCommunicationHandler
     * It's bound to disapear. It provides data retrieval interface to the client. It will be replaced with a REST server.
 * UserSessionConnectionHandler
-    * The handler that deals with the rustic auth layer that will be replaced with JWS/JWT on the not so distant future.
+    * The handler that deals with the rustic authentication layer that will be replaced with JWS/JWT on the not so distant future.
 
 The decision of build this layer lead the rest of the layers to be implemented using the Node.js array of tools. This is not necessarily to be like that forever, but it certainly forced the architecture of the monolithic stage of the app to be that way. The development of this backend server was carried along with the creation of the first client of this implementation, that is a web interface (see [ConGaLi-Web-Fronted](https://github.com/miguel-isasmendi/ConGaLi-Web-Fronted)), this allowed to maintain the whole implementation under the scope of the technologic features and implementation constraints and advantages of ECMAScript 5+.
 
 So, we delayed further decisions about microservices communication and interactions up to the point of having this implementation of the server already working, properly tested so we can rely on that when splitting the server to ensure a speedier recovery on any error or change we could suffer.
 
-The horizontal growth expected to happen on these has is foundations on the decision of allowing a server to handle one or more game instances without taking into account nor being affected by the fact that it could exist other service that will have other instance of a game for the same player. These, actually don't have to interact with each other, so these lack of coupling could be taken as an advantage creating a pool of servers (with a tool such as [PM2](http://pm2.keymetrics.io/), for instance), each one can have a single instance or several handler instances running making easier to control port saturation due the Websocket's resource consuming nature. As a consecuence, we will need a load balancer as an interface to the clients that will have this criteria, among others, into account to delegate the responsibility to hold a game during all it's life cicle to a particular instance of this server.
+The horizontal growth expected to happen on these has is foundations on the decision of allowing a server to handle one or more game instances without taking into account nor being affected by the fact that it could exist other service that will have other instance of a game for the same player. These, actually don't have to interact with each other, so these lack of coupling could be taken as an advantage creating a pool of servers (with a tool such as [PM2](http://pm2.keymetrics.io/), for instance), each one can have a single instance or several handler instances running making easier to control port saturation due the Websocket's resource consuming nature. As a consequence, we will need a load balancer as an interface to the clients that will have this criteria, among others, into account to delegate the responsibility to hold a game during all it's life cicle to a particular instance of this server.
 
 ## 2. Domain
 
@@ -90,6 +90,17 @@ The design of this Model is intended to represent a grouping form of points that
 
 #### 2.2.3. ContextUnawareCell
 The design of this Model is intended to represent a given point in a cell, and a given color. It doesn't know he's neighbors at all, that's CellsGrid responsibility.
+
+#### 2.2.4. ConwaysGame
+The design of this Model is intended to represent collection of grids that all share the users on the grid. It's done in this way to allow having several grids that may have different properties than the others.
+
+Is important to notice that given resources constraints, we will need to estimate when a grid should not be created on a server to ensure that we will have enough memory to fulfill the game purpose, that's why the feature of changing the size of the cells grids in a game is not provided.
+
+#### 2.2.4. TemplateGroup
+The design of this Model is intended to represent named group of cells templates. As simple as that :)
+
+#### 2.2.4. User
+The design of this Model is intended to represent an User in the system, but without storing the information that will be relevant for all the instances of game around. The color is a special case of that, even if we have a common color for an User we may need to change that for a particular game instance given that other user may have the same color. We may disambiguate names using the id, but with color we can't do that.
 
 ## 4. Storage
 
