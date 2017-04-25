@@ -1,5 +1,3 @@
-[**HOME**](Home) » **CONGALI TECHNICAL DOCUMENTATION**
-
 This documentation is intended for readers with technical background on IT, although it should be relatively approachable for a non technical eventual reader, but no promises made on keeping on that way :)
 
 The choice for using Node.js relies on his concurrency features that uses the event-loop an thread pools that are handled internally to allow me to ensure that I can run fast throughput service without blocking the stored representation that is held on memory in the domain business manager (DBM) layer. But this decision has to atone the decision for splitting the service, probably leaving the in-memory version of the service on the DBMs. This will be discussed further on the following sections.
