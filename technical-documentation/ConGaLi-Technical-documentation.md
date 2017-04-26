@@ -78,31 +78,31 @@ The design principles that lead the design was also heavily affected by memory c
 * TemplateGroup
 * User
 
-#### &nbsp;<img src="./images/concept.png" alt="Cells Grid" width="22px"> Cells Grid
+#### &nbsp;<img src="./images/concept.png" alt="Cells Grid" width="20px"> Cells Grid
 The design of this Model had to take into account that it have to be as light weight as possible taking the most of the possible scarce resources available. Having said that, the design taken had the following principles in mind:
 
 * The grid required information such as the boundaries of a grid and name identification, among others.
 * Giving the memory contraints, the amount of cells stored has to be minimal, giving the responsibility to calculate iterate over the living cells to the grid, among others. Also, it lead to deprive each Cell representation to know it's neighbors, leaving that to the Cells grid to figure out.
 * It will have the responsibility of generate upon request a new generation of cells abiding, of course, to the domain rules to do so.
 
-#### &nbsp;<img src="./images/concept.png" alt="Cells Template Definition" width="22px"> Cells Template Definition
+#### &nbsp;<img src="./images/concept.png" alt="Cells Template Definition" width="20px"> Cells Template Definition
 The design of this Model is intended to represent a grouping form of points that can be used with a given offset, and can represent a well know cells configuration on a cells grid.
 
-#### &nbsp;<img src="./images/concept.png" alt="Context Unaware Cell" width="22px"> ContextUnawareCell
+#### &nbsp;<img src="./images/concept.png" alt="Context Unaware Cell" width="20px"> ContextUnawareCell
 The design of this Model is intended to represent a given point in a cell, and a given color. It doesn't know he's neighbors at all, that's CellsGrid responsibility.
 
-#### &nbsp;<img src="./images/concept.png" alt="Conway's Game" width="22px"> ConwaysGame
+#### &nbsp;<img src="./images/concept.png" alt="Conway's Game" width="20px"> ConwaysGame
 The design of this Model is intended to represent collection of grids that all share the users on the grid. It's done in this way to allow having several grids that may have different properties than the others.
 
 Is important to notice that given resources constraints, we will need to estimate when a grid should not be created on a server to ensure that we will have enough memory to fulfill the game purpose, that's why the feature of changing the size of the cells grids in a game is not provided.
 
-#### &nbsp;<img src="./images/concept.png" alt="Template Group" width="22px"> TemplateGroup
+#### &nbsp;<img src="./images/concept.png" alt="Template Group" width="20px"> TemplateGroup
 The design of this Model is intended to represent named group of cells templates. As simple as that :)
 
-#### &nbsp;<img src="./images/concept.png" alt="User" width="22px"> User
+#### &nbsp;<img src="./images/concept.png" alt="User" width="20px"> User
 The design of this Model is intended to represent an User in the system, but without storing the information that will be relevant for all the instances of game around. The color is a special case of that, even if we have a common color for an User we may need to change that for a particular game instance given that other user may have the same color. We may disambiguate names using the id, but with color we can't do that.
 
-## &nbsp;<img src="./images/module.png" alt="Handlers" width="22px"> Storage
+## &nbsp;<img src="./images/module.png" alt="Handlers" width="20px"> Storage
 
 The storage layer may be the less solid implementation in the system right now. This is given the time constraints for building this application. Nevertheless, the debate on how should the persistence of the data be handled is incipient. The choices will be clearly associated to the selected architecture and division of the responsibilities on different microservices.
 
