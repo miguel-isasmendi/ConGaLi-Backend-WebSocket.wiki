@@ -10,7 +10,7 @@ Having into account that this is a architectural setup that will change in the f
 
 The load balancing on the WebSocket layer could be handled with [PM2](http://pm2.keymetrics.io/) and the authentication with JWT/JMS across all servers.
 
-## 1. Handlers
+## &nbsp;<img src="./wiki/images/module.png" alt="Handlers" width="22px"> Handlers
 
 The handlers layer is responsible of handle all the web socket requests from the client and evaluate if the data received have the structure and the data expected from him. So, next are it's responsibilities:
 
@@ -36,13 +36,13 @@ So, we delayed further decisions about microservices communication and interacti
 
 The horizontal growth expected to happen on these has is foundations on the decision of allowing a server to handle one or more game instances without taking into account nor being affected by the fact that it could exist other service that will have other instance of a game for the same player. These, actually don't have to interact with each other, so these lack of coupling could be taken as an advantage creating a pool of servers (with a tool such as [PM2](http://pm2.keymetrics.io/), for instance), each one can have a single instance or several handler instances running making easier to control port saturation due the Websocket's resource consuming nature. As a consequence, we will need a load balancer as an interface to the clients that will have this criteria, among others, into account to delegate the responsibility to hold a game during all it's life cicle to a particular instance of this server.
 
-## 2. Domain
+## &nbsp;<img src="./wiki/images/mind_map.png" alt="Domain" width="22px"> Domain
 
 This part is intended to be partly displaced to a separated REST backend implementation that will be the responsible of the domain logic provided as managers of the behavior of each one of the actions required. This will allow a very particular and interesting horizontal growth.
 
 Some of this objects have the responsibility to throw exceptions upon expected miss behaviors that are assumed to be handled in the Handlers layer to be finally sent, if the case merits and require it, to the client.
 
-### 2.1. Business Logic Managers
+### &nbsp;<img src="./wiki/images/module.png" alt="Business Logic Managers" width="22px"> Business Logic Managers
 
 There are two kinds of logic managers that would resemble each one to a different kind of service:
 * General Logic Managers
@@ -65,7 +65,7 @@ Business Logic Managers is a concept that will remain on time handling the diffe
 
 It's very important to point out that the decision to use Javascript, allowed me to think in a model to store the game grid having a very small footprint, but that's a decision that will be explained further on the Model section.
 
-### 2.2. Model
+### &nbsp;<img src="./wiki/images/module.png" alt="Model" width="22px"> Model
 
 The domain objects are the representation of the core objects whose interaction leads the ulterior motif of the system. The granularity of the domain and the degree of the cohesion they have, needs to be addressed and responsibilities has to be delegated even through different microservices. This decision has to take into account that the whole purpose of this system is to be as close as a real-time application could be given the average infrastructure it has. Such analysis is still undergoing at the moment of writing, but the main direction of the design is already taken.
 
@@ -78,7 +78,7 @@ The design principles that lead the design was also heavily affected by memory c
 * TemplateGroup
 * User
 
-#### 2.2.1. Cells Grid
+#### &nbsp;<img src="./wiki/images/concept.png" alt="Cells Grid" width="22px"> Cells Grid
 The design of this Model had to take into account that it have to be as light weight as possible taking the most of the possible scarce resources available. Having said that, the design taken had the following principles in mind:
 
 * The grid required information such as the boundaries of a grid and name identification, among others.
