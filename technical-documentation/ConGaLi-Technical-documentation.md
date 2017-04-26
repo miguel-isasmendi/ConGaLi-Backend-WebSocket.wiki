@@ -10,7 +10,7 @@ Having into account that this is a architectural setup that will change in the f
 
 The load balancing on the WebSocket layer could be handled with [PM2] and the authentication with JWT/JMS across all servers.
 
-## &nbsp;<img src="/images/module.png" alt="Handlers" width="22px"> Handlers
+## &nbsp;<img src="./images/module.png" alt="Handlers" width="22px"> Handlers
 
 The handlers layer is responsible of handle all the web socket requests from the client and evaluate if the data received have the structure and the data expected from him. So, next are it's responsibilities:
 
