@@ -1,6 +1,6 @@
 We want to make it super-easy for ConGaLi users and contributors to talk to us and connect with each other, to share ideas, solve problems and help make ConGaLi awesome! Here are the main channels we're running currently, we'd love to hear from you on one of them:
 
-## &nbsp;<img src="./images/github.png" alt="GitHub" width="22px"> GitHub
+## &nbsp;<img src="./images/GitHub.png" alt="GitHub" width="22px"> GitHub
 
 ### &nbsp;<img src="./images/bug.png" alt="GitHub" width="20px"> [ConGaLi issues](../issues?direction=desc&sort=created&state=open)
 
