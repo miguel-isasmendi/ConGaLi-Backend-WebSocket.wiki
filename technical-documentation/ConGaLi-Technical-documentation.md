@@ -30,7 +30,7 @@ The main and relevant handlers are:
 * UserSessionConnectionHandler
     * The handler that deals with the rustic authentication layer that will be replaced with JWS/JWT on the not so distant future.
 
-The decision of build this layer lead the rest of the layers to be implemented using the Node.js array of tools. This is not necessarily to be like that forever, but it certainly forced the architecture of the monolithic stage of the app to be that way. The development of this backend server was carried along with the creation of the first client of this implementation, that is a web interface (see [ConGaLi-Web-Fronted]), this allowed to maintain the whole implementation under the scope of the technologic features and implementation constraints and advantages of ECMAScript 5+.
+The decision of build this layer lead the rest of the layers to be implemented using the Node.js array of tools. This is not necessarily to be like that forever, but it certainly forced the architecture of the monolithic stage of the app to be that way. The development of this backend server was carried along with the creation of the first client of this implementation, that is a web interface (see [ConGaLi-Web-Frontend]), this allowed to maintain the whole implementation under the scope of the technologic features and implementation constraints and advantages of ECMAScript 5+.
 
 So, we delayed further decisions about microservices communication and interactions up to the point of having this implementation of the server already working, properly tested so we can rely on that when splitting the server to ensure a speedier recovery on any error or change we could suffer.
 
