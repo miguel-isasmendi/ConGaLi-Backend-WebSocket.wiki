@@ -13,6 +13,8 @@ ConGaLi has been technically designed to:
 * Allow various cell grids per game.
 * Allow joining and leaving other user's game.
 
+We are very exited about this project!
+
 ### More information
 
 This wiki is the main source of documentation for **developers** working with (or contributing to) the ConGaLi project. Sections include:
@@ -20,4 +22,4 @@ This wiki is the main source of documentation for **developers** working with (o
 | [[About ConGaLi|ConGaLi-overview]] | [[Project & Community|ConGaLi-project-and-community]]       | [[Setup Guide|Setting-up-ConGaLi]] | [[Technical Documentation|ConGaLi-technical-documentation]]| [[Contact Us|Talk to us]]|
 |----------------------------|---------------------------------|-------------------------------|---------------------------|---------------------------|
 | [[/images/about.png]] | [[/images/users.png]] | [[/images/support.png]] | [[/images/knowledge_sharing.png]] |  [[/images/feedback.png]] |
-| (this section) Introducing ConGaLi - why we built it and what it does | About the project, and how to contribute | A step-by-step guide to running ConGaLi | Detailed technical documentation on ConGaLi and its sub-systems | (and other community members) through various channels
+| (this section) Introducing ConGaLi - why we built it and what it does | About the project, and how to contribute | A step-by-step guide to running ConGaLi | Detailed technical documentation on ConGaLi and its sub-systems | Give us feedback through various channels
