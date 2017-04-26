@@ -4,7 +4,7 @@ We want to make it super-easy for ConGaLi users and contributors to talk to us a
 
 ### &nbsp;<img src="./images/bug.png" alt="GitHub" width="20px"> [ConGaLi issues](../issues?direction=desc&sort=created&state=open)
 
-If you spot a bug, then please [raise an issue](../issues/new) in our main GitHub project ([this project](../..)); likewise if you have developed a cool new feature or improvement in your ConGaLi fork, then send us a pull request!
+If you spot a bug, then please [raise an issue](../issues/new) in our main GitHub project ([this project](..)); likewise if you have developed a cool new feature or improvement in your ConGaLi fork, then send us a pull request!
 
 If you want to brainstorm a potential new feature, then the ConGaLi mail (see below) is probably a better place to start until we create a better mechanism.
 
