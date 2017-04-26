@@ -5,4 +5,4 @@
 
 ***
 
-<a href="https://icons8.com" alt="Icons8">Icon pack by <img src="./wiki/images/Icons8.png" alt="Icons8" width="20px"></a>
+Icon pack by <a href="https://icons8.com" alt="Icons8"><img src="./wiki/images/Icons8.png" width="20px"></a>
