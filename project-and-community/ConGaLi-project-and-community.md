@@ -6,8 +6,8 @@ To get involved, share your ideas, and collaborate with us, head to our [[Contri
 
 ## Improve ConGaLi
 
-* [Ticket system] [issues] - report bugs and make feature requests
-* [ConGaLi wiki] [wiki] - fork it to contribute tips and documentation
+* [Ticket system] - report bugs and make feature requests
+* [ConGaLi wiki] - fork it to contribute tips and documentation
 
-[issues]: https://github.com/Miguel0/ConGaLi-Backend/issues
-[wiki]: https://github.com/Miguel0/ConGaLi-Backend/wiki
+[Ticket system]: ../../issues
+[ConGaLi wiki]: ../../wiki
