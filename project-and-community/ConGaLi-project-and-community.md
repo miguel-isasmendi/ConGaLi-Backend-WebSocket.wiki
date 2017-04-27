@@ -9,5 +9,5 @@ To get involved, share your ideas, and collaborate with us, head to our [[Contri
 * [Ticket system] - report bugs and make feature requests
 * [ConGaLi wiki] - fork it to contribute tips and documentation
 
-[Ticket system]: ../../issues
-[ConGaLi wiki]: ../../wiki
+[Ticket system]: ../issues
+[ConGaLi wiki]: ../wiki
