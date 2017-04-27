@@ -2,7 +2,7 @@ Welcome to **ConGaLi** - the websocket oriented simulation of Conway's Game of L
 
 This wiki is the main source of documentation for **developers** working with (or contributing to) the ConGaLi project. If this is your first time hearing about ConGaLi, we recommend starting with the [ConGaLi website][website].
 
-## &nbsp;<img src="./wiki/images/compass.png" alt="Quick navigation" width="22px" style='margin-top: 10px'> Quick navigation
+## &nbsp;<img src="./wiki/images/compass.png" alt="Quick navigation" width="22px"> Quick navigation
 
 | [[About ConGaLi|ConGaLi-overview]] | [[Project & Community|ConGaLi-project-and-community]]       | [[Setup Guide|Setting-up-ConGaLi]] | [[Technical Documentation|ConGaLi-technical-documentation]]|
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
