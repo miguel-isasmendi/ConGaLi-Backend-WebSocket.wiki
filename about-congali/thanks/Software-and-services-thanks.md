@@ -12,6 +12,9 @@ The ConGaLi platform is built standing on the shoulders of a whole host of diffe
 * [NVM](https://github.com/creationix/nvm)
 * [Git](http://git-scm.com/)
 * [Linux](http://linux.org/)
+
+We are aiming to add the following ones:
+
 * [Papertrail](https://papertrailapp.com/)
 * [DataDog](https://www.datadoghq.com/)
 * [CircleCI](https://circleci.com/)
