@@ -2,12 +2,11 @@ The ConGaLi team works with the open source community to deliver ConGaLi, the be
 
 ## Contributing
 
-To get involved, share your ideas, and collaborate with us, head to our [[Contributing]] home page.
+| [[Contributing]] | [Ticket system]       | [ConGaLi] |
+|----------------------------|---------------------------------|-------------------------------|
+| [[/images/helping_hand.png]] | [[/images/ticket.png]] | [[/images/ConGaLi.png]] |
+| Site to contribute | Ticketing system | The project |
 
-## Improve ConGaLi
 
-* [Ticket system] - report bugs and make feature requests
-* [ConGaLi wiki] - fork it to contribute tips and documentation
-
-[Ticket system]: ../issues
-[ConGaLi wiki]: ../wiki
+[Ticket system]: ../wiki/issues
+[ConGaLi]: ../..
