@@ -16,11 +16,10 @@ First and foremost, this implementation is agnostic regarding the separation wit
 
 The choice of the technology support was directed with main purposes such as rapid response, as-close-as-possible realtime response to the client, and lightweight footprint services. Also, the need to have a prototype as fast as possible, without debarring the team of any possibility of pursuing the aforementioned goals.
 
-The first technologies selected for that purpose are:
-* [Socket.io]
-* [Node.js]
+The first technologies selected for that purpose are listed on the [[software thanks|Software-and-services-thanks]] wiki page.
 
 ### Communication
+
 
 Does the README clearly and concisely explain the problem, solution, and areas for review?
 Are choices, remaining TODOs, and technical tradeoffs explored and explained?
@@ -28,46 +27,50 @@ Was there clear communication and expectation setting with us during the process
 
 ### Code Quality
 
+We are using ESLint to consolidate the code base in terms of format, and practices. Also, we encourage the use of modules across the app, so we provide also a good base to mock behavior on the test tasks.
 
-Is the code simple, easy to understand/extend, reusable and maintainable?
-Would it pass a code review?
-Are there any code smells or other red flags?
-Is the coding style consistent with the language’s guidelines?
-Is it consistent throughout the codebase?
-Is there good logging?
-Is it easy to debug?
+The logging criteria is something that's not completely consolidated, we have pending discussions on what should log at trace level and what will be the overhead of doing that on the code.
+
+We do provide debug functionality based on [Chrome Tools](https://medium.com/@paul_irish/debugging-node-js-nightlies-with-chrome-devtools-7c4a1b95ae27) tools set.
 
 ### Functionality
 
-Does the application do what was asked?
-If there is anything missing, does the README explain why it is missing?
-Helpful features
+Of course we are functionality driven, but without relegate the needs of the gamer and the possibility to extend the application to add new features and go even bigger :)
+
+We had added some helpful features on that direction like:
+* The possibility to select your own color for each game you join as a player.
+* The possibility to kill cells.
 
 ### Security
 
-Are there any obvious vulnerability?
+If well it's really important to have a very good (if not flawless) security architecture, given time constraints and the scarce resources that we have right now, we have prioritized features over security at this stage of the development. Hence, we have still pending to work on:
 
-### Testing Skills
+* Logging mechanism across all the app using JWT/JWS.
+* Secure logging data storage.
+* Use secure protocols to communicate (being [WSS](https://devcenter.heroku.com/articles/websocket-security) or HTTPS part of the choices that we have in mind)
 
-How thorough are the automated tests?
-Will they be difficult to change if the requirements of the application were to change?
-Are there some unit and some integration tests?
+### Testing
+
+There are lots of unit tests for the domain layer, and the rest of the layers. the integration tests are something that we have to work on more thoroughly as a second priority.
+
+The priority on them is to build the integration tests to ensure we will need to change them only if we really need to, and for that we need to have the architecture more or least already done.
 
 ### Scalability
 
-Will technical choices scale well?
-If not, is there a discussion of those choices in the README?
+We have different matters to take into account for scalability. The main ones are memory usage and speed. The use of memory on the application is something that's took into account and we try to apply best practices across the app.
+
+* We focus on having a lightweight on memory model.
+* The thread use should be as efficient as we can.
+* Each process on the server should be fast and with little to non blocking time.
+* We have pending to implement a command model that will allow us to store each modification done onto each game instance, allowing us to repeat or rebuild the game in case it's the game server is broke.
 
 ### Production-readiness
 
-Does the code include monitoring?
-Proper error handling?
-Is it deployable as is?
+We have into account the next main issues as goals to accomplish to ensure production readiness:
 
-### Correctness / Robustness
-
-e.g. does it behave correctly if a client’s connection is unstable for a few seconds?
-Can we easily build and deploy?
+* We don't have monitoring facilities for the app (Although, this will change in the mid term)
+* We provide a way to deal with application errors and unexpected exceptions to make the service resilient
+* We provide dockerizable configurations for the app.
 
 ## Technical aspects
 
