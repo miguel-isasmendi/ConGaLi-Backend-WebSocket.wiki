@@ -87,18 +87,7 @@ The ConGaLi approach has several technical advantages over more conventional gam
 
 The current ConGaLi architecture has some specific limitations to consider:
 
-* **Issue** - .
-* **Other Issue** - .
+* **Still don't have strong security measures**
+* **Still not proved under heavy app stress**
 
 For more information on these limitations, please see the [[Technical FAQ|Developer-FAQ]].
-
-[Papertrail]: 
-[DataDog]: 
-[CircleCI]: 
-[MongoDB]: 
-[Cassandra]: 
-[JWT/JWS]: 
-[Docker]: 
-[Node.js]: 
-[Restify]: 
-[Socket.io]: 
