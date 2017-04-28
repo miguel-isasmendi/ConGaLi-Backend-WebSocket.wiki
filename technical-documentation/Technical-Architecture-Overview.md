@@ -6,11 +6,11 @@ Actually the architecture is in the midst of changes to go from a monolithic to 
 
 In the rest of this page we explain our rationale for this architecture, map out the specific technical components and finally flag up the strengths and limitations of this architecture.
 
-## &nbsp;<img src="./wiki/images/mind_map.png" alt="Rationale" width="22px"> Rationale
+## &nbsp;<img src="./images/mind_map.png" alt="Rationale" width="22px"> Rationale
 
 ConGaLi's distinctive architecture has been informed by a set of key design principles:
 
-### &nbsp;<img src="./wiki/images/app_symbol.png" alt="Architecture" width="22px"> Architecture
+### &nbsp;<img src="./images/app_symbol.png" alt="Architecture" width="22px"> Architecture
 
 First and foremost, this implementation is agnostic regarding the separation with the clients, ensuring a clean separation and avoiding any opinionated issue that may arose.
 
@@ -18,7 +18,7 @@ The choice of the technology support was directed with main purposes such as rap
 
 The first technologies selected for that purpose are listed on the [[software thanks|Software-and-services-thanks]] wiki page.
 
-### &nbsp;<img src="./wiki/images/feedback.png" alt="Communication" width="22px"> Communication
+### &nbsp;<img src="./images/feedback.png" alt="Communication" width="22px"> Communication
 
 
 Does the README clearly and concisely explain the problem, solution, and areas for review?
