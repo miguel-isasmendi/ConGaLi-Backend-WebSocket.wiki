@@ -6,11 +6,11 @@ Actually the architecture is in the midst of changes to go from a monolithic to 
 
 In the rest of this page we explain our rationale for this architecture, map out the specific technical components and finally flag up the strengths and limitations of this architecture.
 
-## Rationale
+## &nbsp;<img src="./wiki/images/mind_map.png" alt="Rationale" width="22px"> Rationale
 
 ConGaLi's distinctive architecture has been informed by a set of key design principles:
 
-### Architecture
+### &nbsp;<img src="./wiki/images/app_symbol.png" alt="Architecture" width="22px"> Architecture
 
 First and foremost, this implementation is agnostic regarding the separation with the clients, ensuring a clean separation and avoiding any opinionated issue that may arose.
 
@@ -18,7 +18,7 @@ The choice of the technology support was directed with main purposes such as rap
 
 The first technologies selected for that purpose are listed on the [[software thanks|Software-and-services-thanks]] wiki page.
 
-### Communication
+### &nbsp;<img src="./wiki/images/feedback.png" alt="Communication" width="22px"> Communication
 
 
 Does the README clearly and concisely explain the problem, solution, and areas for review?
@@ -78,16 +78,16 @@ We have into account the next main issues as goals to accomplish to ensure produ
 
 The ConGaLi approach has several technical advantages over more conventional game approaches. In no particular order, these advantages are:
 
-* **Scalable** - .
-* **Integrable with other data sources** - .
-* **Clean separation of gaming interaction and data storage an analysis** - .
-* **Easy to modify and extend** - .
+* Scalable.
+* Integrable with other data 
+* Clean separation of gaming interaction and data storage an analysis.
+* Easy to modify and extend.
 
 ### Limitations
 
 The current ConGaLi architecture has some specific limitations to consider:
 
-* **Still don't have strong security measures**
-* **Still not proved under heavy app stress**
+* Still don't have strong security measures.
+* Still not proved under heavy app stress.
 
 For more information on these limitations, please see the [[Technical FAQ|Developer-FAQ]].
