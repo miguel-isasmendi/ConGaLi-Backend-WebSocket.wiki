@@ -1,4 +1,4 @@
-## Frequently Asked Questions
+[**HOME**](Home) > [**PROJECT & COMMUNITY**](ConGaLi-project-and-community) > [**ABOUT**](ConGaLi-overview) > [**FREQUENTLY ASKED QUESTIONS**](.)
 
 * [Is ConGaLi real-time?](#rt)
 * [Does ConGaLi have a graphical user interface?](#gui)
@@ -40,11 +40,11 @@ Plenty! Checkout our [[Product roadmap]] for details.
 ### How can I contribute to ConGaLi?
 <a name="contribute" />
 
-The ConGaLi team welcomes contributions! The core team (ConGaLi Ltd) is small so we would love more people to join in and help realise our objectives of building the world's most cool and flexible Conway's Game Simulation. Stay tuned for a more detailed update on how best you can contribute to ConGaLi. 
+The ConGaLi team welcomes contributions! The core team (ConGaLi Ltd) is small so we would love more people to join in and help realise our objectives of building the world's most cool and flexible Conway's Game Simulation. Stay tuned for a more detailed update on how best you can contribute to ConGaLi.
 
 ### Question not on this list?
 <a name="otherq" />
 
 Get in touch with us and ask it! See our [[Talk to us]] page for contact details.
 
-[Web Project]: https://github.com/Miguel0/ConGaLi-Web-Fronted
+[Web Project]: https://github.com/miguel-isasmendi/ConGaLi-Web-Fronted

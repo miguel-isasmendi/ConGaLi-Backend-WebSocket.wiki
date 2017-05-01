@@ -1,3 +1,5 @@
+[**HOME**](Home) > [**PROJECT & COMMUNITY**](ConGaLi-project-and-community) > [**ABOUT**](.)
+
 Conway's Game of Life simulation powered by Socket.io and Node.js.
 
 ConGaLi is a game that will let you simulate Conway's Game cells survival and generation by different players at real time among the following features:

@@ -10,7 +10,7 @@ ConGaLi is open source software - we welcome contributors! Some things you might
 
 If you would like to contribute, we ask you to:
 
-## 1. Sign our Contributor License Agreement
+##&nbsp;<img src="./images/sign_up.png" alt="Sign our Contributor License Agreement" width="22px"> Sign our Contributor License Agreement
 
 We have two different Contributor License Agreements (CLAs), depending on whether you are contributing in a personal or professional capacity. Both are based on the Apache Software Foundation's own CLAs, with modifications:
 
@@ -19,13 +19,13 @@ We have two different Contributor License Agreements (CLAs), depending on whethe
 
 Please complete and sign the most appropriate CLA for you. For more information, see our dedicated page on our [Contributor License Agreements](CLA).
 
-## 2. Join the conversation
+##&nbsp;<img src="./images/add_user_group_man_man.png" alt="Join the conversation" width="22px"> Join the conversation
 
 Have an idea for ConGaLi? Found a bug? We encourage you to file a [new-issue] before writing code. Announcing what you're working on (or even just your need or pain points) starts a collaborative process to identify general solutions and helps us all avoid duplicating effort.
 
 Let's build ConGaLi and grow our community, together. You can find other ways of joining the conversation on our [[Talk to us]] page.
 
-## 3. Browse our Contributor Guides
+##&nbsp;<img src="./images/compass.png" alt="Browse our Contributor Guides" width="22px"> Browse our Contributor Guides
 
 We are working on a set of Contributor Guides to make contributing to every aspect of ConGaLi as painfree as possible:
 
@@ -36,4 +36,4 @@ We are working on a set of Contributor Guides to make contributing to every aspe
 [Individual Contributor License Agreement v1.0]: path
 [Software Grant and Corporate Contributor License Agreement v1.0]: path
 
-[new issue]: https://github.com/Miguel0/ConGaLi-Backend/issues/new
+[new issue]: https://github.com/miguel-isasmendi/ConGaLi-Backend-WebSocket/issues/new

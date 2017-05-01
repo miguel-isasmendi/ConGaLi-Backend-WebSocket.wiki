@@ -1,12 +1,9 @@
-**[HOME](Home)** > **[PROJECT & COMMUNITY](ConGaLi-project-and-community)**
+[**HOME**](Home) > [**PROJECT & COMMUNITY**](ConGaLi-project-and-community)
 
 **Our community**
-- [[Talk to us]]  
-- [[Our users]]  
-- [[Our contributors]] 
-- [[Testimonials]]  
+- [[Talk to us]]
 
-**[[Contributing]]** 
+**[[Contributing]]**
 - [Development](Contributing-to-development)
 - [Documentation](Contributing-to-documentation)
 - Translations _(coming soon)_

@@ -1,3 +1,5 @@
+[**HOME**](Home) > [**TECHNICAL DOCUMENTATION**](ConGaLi-Technical-documentation) > [**SETTING UP CONGALI**](.)
+
 This are the instructions needed to run ConGaLi on your local environment.
 
 This configuration uses a local installation of istambul for coverage, so you won't need to run any particular script before the build process. There are possible failures running Istanbul on Windows so, if any issue arises, yo will have to investigate on that direction.
@@ -6,11 +8,13 @@ This server is configured and is suggested to be tested along with the Web front
 
 ##&nbsp;<img src="./images/toolbox.png" alt="Build Setup" width="22px"> Build Setup
 
-``` bash
+### Using NPM
+
+```
 # install dependencies
 npm install
 
-# serve at localhost:3000, opens port for debugging process.
+# serve at localhost:3000, opens another port for debugging process.
 npm run dev|
 
 # serve at localhost:3000
@@ -24,4 +28,20 @@ npm coverage
 
 # run all tests
 npm test
+```
+### Using Docker
+
+#### Create new DB container: localContainerName
+```
+docker run -i -t --name localContainerName -p 8083:8083 remoteurl/image_name
+(ctrl-c) to stop command
+
+docker start localContainerName
+docker network connect localNetworkName localContainerName
+```
+#### Build new WebSocket Backend bundle image:
+```
+cd {project-root}
+docker build -t remoteurl/image_name:version .
+// write a script to update the local version of the app
 ```

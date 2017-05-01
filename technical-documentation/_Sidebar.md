@@ -14,4 +14,4 @@
 
 **Common**
 
-[technical-architecture]: url
+[Technical Architecture Overview](Technical-Architecture-Overview)

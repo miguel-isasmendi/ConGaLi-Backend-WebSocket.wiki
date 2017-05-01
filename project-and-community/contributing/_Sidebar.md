@@ -1,11 +1,11 @@
-**[HOME](Home)** > **[PROJECT & COMMUNITY](ConGaLi-project-and-community)** > **[CONTRIBUTING](Contributing)**
+[**HOME**](Home) > [**PROJECT & COMMUNITY**](ConGaLi-project-and-community) > [**CONTRIBUTING**](Contributing)
 
 **Our community**
 - [[Talk to us]]  
 - [[Our users]]  
-- [[Our contributors]] 
+- [[Our contributors]]
 
-**[[Contributing]]** 
+**[[Contributing]]**
 - [Development](Contributing-to-development)
 - [Documentation](Contributing-to-documentation)
 - Translations _(coming soon)_
