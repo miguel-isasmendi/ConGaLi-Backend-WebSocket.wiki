@@ -2,14 +2,14 @@
 
 This are the tasks to be completed as we advance on the project:
 
-##&nbsp;<img src="./images/checkmark.png" alt="Open source projects" width="20px"> Originally requested
+## &nbsp;<img src="./images/checkmark.png" alt="Open source projects" width="20px"> Originally requested
 - [x] The game should tick automatically at a predefined interval, at say, 1 step per second.
 - [x] This server allows multiple clients to share the same, synchronized world view.
 - [x] Each client is assigned a random color on initialization.
 - [x] Creating a point on any grid will create a live cell on that grid with the client’s color. This change should be synchronized across all connected clients. (Using any mechanism to achieve this, such as polling, comet or WebSocket).
 - [x] When a dead cell revives by rule #4 , it will be given a color that is the average of its neighbors (that revive it).
 
-##&nbsp;<img src="./images/checkmark.png" alt="Open source projects" width="20px"> Requirement enhancement
+## &nbsp;<img src="./images/checkmark.png" alt="Open source projects" width="20px"> Requirement enhancement
 - [x]  _Give the creator of the Grid Cell to config the tick interval upon creation._
 - [x]  _Implement some kind of users authentication._
 - [ ]  _Implement some kind of storage for users data._

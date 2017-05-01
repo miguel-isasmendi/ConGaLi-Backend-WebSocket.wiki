@@ -2,9 +2,9 @@
 
 The ConGaLi project is very grateful for the help and assistance provided by the following companies and open source projects:
 
-###&nbsp;<img src="./images/related_companies.png" alt="Companies" width="20px"> Companies
+### &nbsp;<img src="./images/related_companies.png" alt="Companies" width="20px"> Companies
 
-###&nbsp;<img src="./images/open_source.png" alt="Open source projects" width="20px"> Open source projects
+### &nbsp;<img src="./images/open_source.png" alt="Open source projects" width="20px"> Open source projects
 
 The ConGaLi platform is built standing on the shoulders of a whole host of different open source frameworks, libraries and tools. Without the amazing ongoing work by these individuals, companies and not-for-profits, the ConGaLi project literally could not exist:
 

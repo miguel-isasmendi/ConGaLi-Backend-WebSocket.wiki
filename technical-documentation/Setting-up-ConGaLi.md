@@ -6,7 +6,7 @@ This configuration uses a local installation of istambul for coverage, so you wo
 
 This server is configured and is suggested to be tested along with the Web fronted developed along, although you can use whenever client you like, as long you provide the propper data to this endpoint.
 
-##&nbsp;<img src="./images/toolbox.png" alt="Build Setup" width="22px"> Build Setup
+## &nbsp;<img src="./images/toolbox.png" alt="Build Setup" width="22px"> Build Setup
 
 ### Using NPM
 
