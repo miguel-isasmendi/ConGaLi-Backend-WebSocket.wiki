@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**PROJECT & COMMUNITY**](ConGaLi-project-and-community) > [**ABOUT**](ConGaLi-overview) > [**SOFTWARE & SERVICE THANKS**](.)
+[**HOME**](Home) > [**PROJECT & COMMUNITY**](ConGaLi-project-and-community) > [**ABOUT**](ConGaLi-overview) > **SOFTWARE & SERVICE THANKS**
 
 The ConGaLi project is very grateful for the help and assistance provided by the following companies and open source projects:
 

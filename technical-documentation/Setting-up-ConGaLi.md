@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**TECHNICAL DOCUMENTATION**](ConGaLi-Technical-documentation) > [**SETTING UP CONGALI**](.)
+[**HOME**](Home) > [**TECHNICAL DOCUMENTATION**](ConGaLi-Technical-documentation) > **SETTING UP CONGALI**
 
 This are the instructions needed to run ConGaLi on your local environment.
 

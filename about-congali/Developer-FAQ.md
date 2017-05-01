@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**PROJECT & COMMUNITY**](ConGaLi-project-and-community) > [**ABOUT**](ConGaLi-overview) > [**FREQUENTLY ASKED QUESTIONS**](.)
+[**HOME**](Home) > [**PROJECT & COMMUNITY**](ConGaLi-project-and-community) > [**ABOUT**](ConGaLi-overview) > **FREQUENTLY ASKED QUESTIONS**
 
 * [Is ConGaLi real-time?](#rt)
 * [Does ConGaLi have a graphical user interface?](#gui)

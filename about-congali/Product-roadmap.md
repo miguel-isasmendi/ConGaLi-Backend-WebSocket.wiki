@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**PROJECT & COMMUNITY**](ConGaLi-project-and-community) > [**ABOUT**](ConGaLi-overview) > [**ROADMAP**](.)
+[**HOME**](Home) > [**PROJECT & COMMUNITY**](ConGaLi-project-and-community) > [**ABOUT**](ConGaLi-overview) > **ROADMAP**
 
 The current release of ConGaLi is **Release -1 Roasted chicken**. The planned roadmap for ConGaLi is divided in two:
 

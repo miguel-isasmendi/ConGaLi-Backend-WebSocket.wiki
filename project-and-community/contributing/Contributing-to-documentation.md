@@ -1,6 +1,6 @@
 <a name="top" />
 
-[**HOME**](Home) > [**PROJECT & COMMUNITY**](ConGaLi-project-and-community) > [**CONTRIBUTING**](Contributing) > [Documentation](Contributing-to-documentation)
+[**HOME**](Home) > [**PROJECT & COMMUNITY**](ConGaLi-project-and-community) > [**CONTRIBUTING**](Contributing) > **DOCUMENTATION**
 
 We welcome contributors to the ConGaLi documentation with open arms - just as we welcome contributors to the ConGaLi codebase!
 

@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**PROJECT & COMMUNITY**](ConGaLi-project-and-community) > [**OUR CONTRIBUTORS**](.)
+[**HOME**](Home) > [**PROJECT & COMMUNITY**](ConGaLi-project-and-community) > **OUR CONTRIBUTORS**
 
 ##&nbsp;<img src="./images/concept.png" alt="Development" width="22px"> Development
 

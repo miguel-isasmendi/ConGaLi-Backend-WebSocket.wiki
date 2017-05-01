@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**PROJECT & COMMUNITY**](ConGaLi-project-and-community) > [**Contributor License Agreement**](.)
+[**HOME**](Home) > [**PROJECT & COMMUNITY**](ConGaLi-project-and-community) > **Contributor License Agreement**
 
 ##&nbsp;<img src="./images/law.png" alt="Why we have a CLA" width="22px"> Why we have a CLA
 

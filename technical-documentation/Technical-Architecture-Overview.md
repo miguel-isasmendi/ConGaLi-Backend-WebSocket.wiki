@@ -1,5 +1,5 @@
 <a name="top" />
-[**HOME**](Home) > [**TECHNICAL DOCUMENTATION**](ConGaLi-Technical-documentation) > [**TECHNICAL ARQUITECTURE OVERVIEW**](.)
+[**HOME**](Home) > [**TECHNICAL DOCUMENTATION**](ConGaLi-Technical-documentation) > **TECHNICAL ARQUITECTURE OVERVIEW**
 
 ConGaLi has an architecture which consists of the following sub-systems:
 
