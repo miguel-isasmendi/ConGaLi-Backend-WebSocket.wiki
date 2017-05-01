@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**PROJECT & COMMUNITY**](ConGaLi-project-and-community) > **Communicate with us**
+[**HOME**](Home) > [**PROJECT & COMMUNITY**](ConGaLi-project-and-community) > **COMMUNICATE WITH US**
 
 We want to make it super-easy for ConGaLi users and contributors to talk to us and connect with each other, to share ideas, solve problems and help make ConGaLi awesome! Here are the main channels we're running currently, we'd love to hear from you on one of them:
 

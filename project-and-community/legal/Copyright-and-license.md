@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**PROJECT & COMMUNITY**](ConGaLi-project-and-community) > **Copyright and license**
+[**HOME**](Home) > [**PROJECT & COMMUNITY**](ConGaLi-project-and-community) > **COPYRIGHT AND LICENSE**
 
 ## &nbsp;<img src="./images/law.png" alt="Copyright" width="22px"> Copyright
 

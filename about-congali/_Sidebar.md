@@ -2,7 +2,7 @@
 
 **Introduction**  
 - [ConGaLi overview](ConGaLi-overview)  
-- [[Technical architecture|Technical-architecture]]  
+- [[Technical architecture|Technical-Architecture-Overview]]  
 - [[Developer FAQ]]  
 - [Roadmap](Product-roadmap)  
 

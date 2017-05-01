@@ -1,5 +1,5 @@
-<a name="top" />
 [**HOME**](Home) > **TECHNICAL DOCUMENTATION**
+<a name="top" />
 
 This documentation is intended for readers with technical background on IT, although it should be relatively approachable for a non technical eventual reader, but no promises made on keeping on that way :)
 
