@@ -1,4 +1,4 @@
-**ABOUT CONGALI** 
+**ABOUT CONGALI**
 
 **Introduction**  
 - [ConGaLi overview](ConGaLi-overview)  
@@ -7,7 +7,6 @@
 - [Roadmap](Product-roadmap)  
 
 **Thanks**
-- Sponsors  
 - [Software and services](Software-and-services-thanks)
 - [Contributors](Our-contributors)  
 
