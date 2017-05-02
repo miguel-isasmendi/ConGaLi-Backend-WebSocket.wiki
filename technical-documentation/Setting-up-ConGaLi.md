@@ -33,7 +33,7 @@ npm test
 
 #### Create new DB container: localContainerName
 ```
-docker run -i -t --name localContainerName -p 8083:8083 remoteurl/image_name
+docker run -i -t --name localContainerName -p 3000:1996 image_name
 (ctrl-c) to stop command
 
 docker start localContainerName
