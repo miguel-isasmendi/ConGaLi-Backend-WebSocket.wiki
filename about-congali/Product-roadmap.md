@@ -1,8 +1,8 @@
 [**HOME**](Home) > [**PROJECT & COMMUNITY**](ConGaLi-project-and-community) > [**ABOUT**](ConGaLi-overview) > **ROADMAP**
 
-The current release of ConGaLi is **Release -1 Roasted squalid chicken** :P. 
+The current release of ConGaLi is **Release -1 Roasted squalid chicken** :P.
 
-## SDLC stages
+## &nbsp;<img src="./images/adventure_map.png" alt="SDLC stages" width="22px"> SDLC stages
 
 The roadmap will be carried on respecting the following stages that we will use during the SDLC:
 
@@ -12,11 +12,11 @@ The roadmap will be carried on respecting the following stages that we will use 
 4. **release candidate**
 5. **long term support**
 
-## General goals
+## &nbsp;<img src="./images/pin_cushion.png" alt="General goals" width="22px"> General goals
 
 The planned roadmap for ConGaLi is divided as follows on the next sections.
 
-### Short term
+### &nbsp;<img src="./images/map_pin.png" alt="Short term" width="20px"> Short term
 
 _"a series of core enhancements"_
 
@@ -26,19 +26,19 @@ _"a series of core enhancements"_
 * Adding specific, mostly incremental features.
 * Tweaking and bug fixes to the core platform.
 
-### Longer term
+### &nbsp;<img src="./images/map_pin.png" alt="Mid term" width="20px"> Mid term
 
 _"Splitting the microservices"_
 
 * Going alpha upwards.
 * Creating the authentication service.
 * Creating the model generic storage.
-* building the scaffolding for the architecture and testing the inclussion of loopBack and NodeMQ among them.
+* building the scaffolding for the architecture and testing the inclusion of loopBack and NodeMQ among them.
 
-### Longer term
+### &nbsp;<img src="./images/map_pin.png" alt="Long term" width="20px"> Long term
 
 _"adding system perturbation features and ensuring architecture sturdiness"_
 
 * Adding random events generation and other cool stuff to the current implementation.
-* Performance tweek
+* Performance tweeks
 * Large scale tests
