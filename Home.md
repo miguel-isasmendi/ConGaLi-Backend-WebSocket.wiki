@@ -1,4 +1,4 @@
-Welcome to **ConGaLi** - the websocket oriented simulation of Conway's Game of Life backend support powered by Socket.io and Node.js. This wiki is inspired on the [Snowplow wiki][snowplow].
+Welcome to **ConGaLi** - the websocket oriented simulation of Conway's Game of Life backend support powered by Socket.io and Node.js. This wiki is inspired on the [Snowplow's wiki][snowplow].
 
 This wiki is the main source of documentation for **developers** working with (or contributing to) the ConGaLi project. If this is your first time hearing about ConGaLi, we recommend starting with the [ConGaLi website][website].
 
