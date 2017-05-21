@@ -9,7 +9,7 @@ The technical documentation reflects the ConGaLi architecture, with his layers:
 
 Having into account that this is a architectural setup that will change in the future, the actual implementation of this server is separated into the following layers that will be explained below:
 
-![architecture][technical-architecture]
+![Architecture][technical-architecture]
 
 The load balancing on the WebSocket layer could be handled with [PM2] and the authentication with JWT/JMS across all servers.
 
@@ -121,6 +121,6 @@ At the moment of writing, the StorageDAO stores Models in data structures on mem
 
 [Back to top](#top)
 
-[technical-architecture]: url
+[technical-architecture]: ./img/ARQ_impl_svc_actual.png
 [ConGaLi-Web-Frontend]: https://github.com/miguel-isasmendi/ConGaLi-Web-Fronted
 [PM2]: http://pm2.keymetrics.io/
