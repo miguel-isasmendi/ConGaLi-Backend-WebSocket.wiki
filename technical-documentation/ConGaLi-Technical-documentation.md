@@ -121,6 +121,6 @@ At the moment of writing, the StorageDAO stores Models in data structures on mem
 
 [Back to top](#top)
 
-[technical-architecture]: ./img/ARQ_impl_svc_actual.png
+[technical-architecture]: ./images/ARQ_impl_svc_actual.png
 [ConGaLi-Web-Frontend]: https://github.com/miguel-isasmendi/ConGaLi-Web-Fronted
 [PM2]: http://pm2.keymetrics.io/
