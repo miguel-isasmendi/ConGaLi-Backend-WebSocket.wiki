@@ -3,7 +3,7 @@
 
 ConGaLi has an architecture which consists of the following sub-systems:
 
-![architecture] [conceptual-architecture]
+![conceptual-architecture][conceptual-architecture]
 
 Actually the architecture is in the midst of changes to go from a monolithic to a microservices architecture, change that it's explained in detail on the technical documentation.
 
