@@ -3,9 +3,11 @@
 
 ConGaLi has an architecture which consists of the following sub-systems:
 
-![conceptual-architecture][conceptual-architecture]
+![actual_architecture][Actual Architecture]
 
-Actually the architecture is in the midst of changes to go from a monolithic to a microservices architecture, change that it's explained in detail on the technical documentation.
+Actually the architecture is in the midst of changes to go from a monolithic to a microservices architecture, change that it's explained in detail on the technical documentation, and will end up with a schema like the following:
+
+![long_term_complete_architecture][Long term Complete Architecture]
 
 In the rest of this page we explain our rationale for this architecture, map out the specific technical components and finally flag up the strengths and limitations of this architecture.
 
@@ -96,3 +98,7 @@ The current ConGaLi architecture has some specific limitations to consider:
 For more information on these limitations, please see the [[Technical FAQ|Developer-FAQ]].
 
 [conceptual-architecture]: ./images/ARQ_impl_svc_mid_term.png
+[actual_architecture]: ./images/ARQ_impl_svc_actual.png
+[mid_term_architecture]: ./images/ARQ_impl_svc_mid_term.png
+[long_term_architecture]: ./images/ARQ_impl_svc_long_term.png
+[long_term_complete_architecture]: ./images/ARQ_microsvc_schema_long_term_complete.png
