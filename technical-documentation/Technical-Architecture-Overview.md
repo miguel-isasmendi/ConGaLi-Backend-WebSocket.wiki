@@ -3,11 +3,11 @@
 
 ConGaLi has an architecture which consists of the following sub-systems:
 
-![actual_architecture][Actual Architecture]
+![Actual Architecture][actual_architecture]
 
 Actually the architecture is in the midst of changes to go from a monolithic to a microservices architecture, change that it's explained in detail on the technical documentation, and will end up with a schema like the following:
 
-![long_term_complete_architecture][Long term Complete Architecture]
+![Long term Complete Architecture][long_term_complete_architecture]
 
 In the rest of this page we explain our rationale for this architecture, map out the specific technical components and finally flag up the strengths and limitations of this architecture.
 
