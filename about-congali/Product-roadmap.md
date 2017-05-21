@@ -18,6 +18,8 @@ The planned roadmap for ConGaLi is divided as follows on the next sections.
 
 ### &nbsp;<img src="./images/map_pin.png" alt="Short term" width="20px"> Short term
 
+![actual_architecture][Actual Architecture]
+
 _"a series of core enhancements"_
 
 * Deploying the first version of the app on-line.
@@ -28,6 +30,7 @@ _"a series of core enhancements"_
 
 ### &nbsp;<img src="./images/map_pin.png" alt="Mid term" width="20px"> Mid term
 
+![mid_term_architecture][Middle term Architecture]
 _"Splitting the microservices"_
 
 * Going alpha upwards.
@@ -37,8 +40,14 @@ _"Splitting the microservices"_
 
 ### &nbsp;<img src="./images/map_pin.png" alt="Long term" width="20px"> Long term
 
+![long_term_architecture][long term Architecture]
+
 _"adding system perturbation features and ensuring architecture sturdiness"_
 
 * Adding random events generation and other cool stuff to the current implementation.
 * Performance tweeks
 * Large scale tests
+
+[actual_term_architecture]: ./images/ARQ_impl_svc_actual.png
+[mid_term_architecture]: ./images/ARQ_impl_svc_mid_term.png
+[long_term_architecture]: ./images/ARQ_impl_svc_long_term.png
