@@ -94,3 +94,5 @@ The current ConGaLi architecture has some specific limitations to consider:
 * Still not proved under heavy app stress.
 
 For more information on these limitations, please see the [[Technical FAQ|Developer-FAQ]].
+
+[conceptual-architecture]: ./images/ARQ_impl_svc_mid_term.png
