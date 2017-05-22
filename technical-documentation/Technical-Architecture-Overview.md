@@ -3,7 +3,7 @@
 
 ConGaLi has an architecture which consists of the following sub-systems:
 
-![Actual Architecture][actual_architecture]
+<img src="./images/ARQ_impl_svc_actual.png" alt="Actual Architecture" height="90px">
 
 Actually the architecture is in the midst of changes to go from a monolithic to a microservices architecture, change that it's explained in detail on the technical documentation, and will end up with a schema like the following:
 
