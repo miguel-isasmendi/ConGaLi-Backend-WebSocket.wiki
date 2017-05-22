@@ -18,7 +18,7 @@ The planned roadmap for ConGaLi is divided as follows on the next sections.
 
 ### &nbsp;<img src="./images/map_pin.png" alt="Short term" width="20px"> Short term
 
-<img src="./images/ARQ_impl_svc_actual.png" alt="Actual Architecture" width="220px">
+<img src="./images/ARQ_impl_svc_actual.png" alt="Actual Architecture" width="300px">
 
 _"a series of core enhancements"_
 
@@ -30,7 +30,7 @@ _"a series of core enhancements"_
 
 ### &nbsp;<img src="./images/map_pin.png" alt="Mid term" width="20px"> Mid term
 
-<img src="./images/ARQ_impl_svc_mid_term.png" alt="Middle term Architecture" height="220px">
+<img src="./images/ARQ_impl_svc_mid_term.png" alt="Middle term Architecture" height="300px">
 
 _"Splitting the microservices"_
 
