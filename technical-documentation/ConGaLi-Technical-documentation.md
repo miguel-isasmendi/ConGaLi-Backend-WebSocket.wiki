@@ -9,7 +9,7 @@ The technical documentation reflects the ConGaLi architecture, with his layers:
 
 Having into account that this is a architectural setup that will change in the future, the actual implementation of this server is separated into the following layers that will be explained below:
 
-![Architecture][technical-architecture]
+<img src="./images/ARQ_impl_svc_actual.png" alt="Architecture" height="170px">
 
 The load balancing on the WebSocket layer could be handled with [PM2] and the authentication with JWT/JMS across all servers.
 
