@@ -23,7 +23,7 @@ The planned roadmap for ConGaLi is divided as follows on the next sections.
 _"a series of core enhancements"_
 
 * Deploying the first version of the app on-line.
-* Prepare the service to work with Docker and Heroku.
+* Prepare the service to work with Docker and/or Heroku.
 * Add tests and prepare the codebase to be decoupled.
 * Adding specific, mostly incremental features.
 * Tweaking and bug fixes to the core platform.
