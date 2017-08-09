@@ -65,6 +65,6 @@ docker build -t remoteurl/image_name:version .
 
 ## &nbsp;<img src="./images/game_controller.png" alt="Running the game" width="22px"> Running the game
 The steps to play the game are as follow:
-1. [Build & run the Backend] (https://github.com/miguel-isasmendi/ConGaLi-Backend-WebSocket/wiki/Setting-up-ConGaLi#-backend-build-setup)
+1. [Build & run the Backend](https://github.com/miguel-isasmendi/ConGaLi-Backend-WebSocket/wiki/Setting-up-ConGaLi#-backend-build-setup)
 2. [Build & run the web Frontend interface](https://github.com/miguel-isasmendi/ConGaLi-Web-Fronted#-build-setup)
 3. Open your Web Browser at [http://localhost:8080](http://localhost:8080) Enjoy :)
