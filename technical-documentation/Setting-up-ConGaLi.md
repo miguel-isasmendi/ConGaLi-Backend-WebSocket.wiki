@@ -12,22 +12,22 @@ This server is configured and is suggested to be tested along with the Web front
 
 ```
 # install dependencies
-npm install
+**npm install**
 
 # serve backend at localhost:3000, opens another port for debugging process.
-npm run dev
+**npm run dev**
 
 # serve backend at localhost:3000
-npm run app
+**npm run app**
 
 # run unit tests
-npm run unit
+**npm run unit**
 
 # run coverage
-npm coverage
+**npm coverage**
 
 # run all tests
-npm test
+**npm test**
 ```
 ### Using Docker
 
