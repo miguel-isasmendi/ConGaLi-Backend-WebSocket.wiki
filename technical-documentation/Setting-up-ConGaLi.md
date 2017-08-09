@@ -29,7 +29,7 @@ npm coverage
 # run all tests
 npm test
 ```
-### &nbsp;<img src="./images/support.png" alt="Heroku configuration/setup" width="22px"> Heroku configuration/setup
+### &nbsp;<img src="./images/Heroku.png" alt="Heroku configuration/setup" width="22px"> Heroku configuration/setup
 
 As a first approach to the build process we use Docker to develop in the local environment, so I had to modify the configuration to really be available on Heroku. And we will have to develop inside a container within Docker with the proper net configuration:
 
@@ -46,7 +46,7 @@ and after that I was able to simulate the build running
 **"_npm run build_"**
 **"_nf start_"** if you have foreman or **"_npm start_"** if you don't.
 
-### Using Docker
+### &nbsp;<img src="./images/Docker.png" alt="Using Docker" width="22px"> Using Docker
 
 #### Create new DB container: localContainerName
 ```
@@ -62,7 +62,8 @@ cd {project-root}
 docker build -t remoteurl/image_name:version .
 // write a script to update the local version of the app
 ```
-## &nbsp;<img src="./images/support.png" alt="Running the game" width="22px"> Running the game
+
+## &nbsp;<img src="./images/game_controller.png" alt="Running the game" width="22px"> Running the game
 The steps to play the game are as follow:
 1. [Build & run the Backend] (https://github.com/miguel-isasmendi/ConGaLi-Backend-WebSocket/wiki/Setting-up-ConGaLi#-backend-build-setup)
 2. [Build & run the web Frontend interface](https://github.com/miguel-isasmendi/ConGaLi-Web-Fronted#-build-setup)
