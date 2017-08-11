@@ -33,8 +33,6 @@ npm test
 
 As a first approach to the build process we use Docker to develop in the local environment, so I had to modify the configuration to really be available on Heroku. And we will have to develop inside a container within Docker with the proper net configuration:
 
-**The websocket server will be referenced in the web interface as "congali-web-interface.herokuapp.com".In consequence, you have to modify the host file of your OS, or use other kind of redirection framework.**
-
 In Linux I've had to install node's port of [foreman](https://github.com/strongloop/node-foreman) to avoid permissions issues by running "heroku local":
 
 **_npm install -g foreman_**
@@ -65,6 +63,6 @@ docker build -t remoteurl/image_name:version .
 
 ## &nbsp;<img src="./images/game_controller.png" alt="Running the game" width="22px"> Running the game
 The steps to play the game are as follow:
-1. [Build & run the Backend](https://github.com/miguel-isasmendi/ConGaLi-Backend-WebSocket/wiki/Setting-up-ConGaLi#-backend-build-setup)
-2. [Build & run the web Frontend interface](https://github.com/miguel-isasmendi/ConGaLi-Web-Fronted#-build-setup)
+1. [Build & run the Backend "npm run dev"](https://github.com/miguel-isasmendi/ConGaLi-Backend-WebSocket/wiki/Setting-up-ConGaLi#-backend-build-setup)
+2. [Build & run the web Frontend interface using "npm run dev"](https://github.com/miguel-isasmendi/ConGaLi-Web-Fronted#-build-setup)
 3. Open your Web Browser at [http://localhost:8080](http://localhost:8080) Enjoy :)
